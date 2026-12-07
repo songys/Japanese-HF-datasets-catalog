@@ -1,0 +1,33 @@
+{
+  "last_updated": "2026-12-07T06:18:09.061941",
+  "statistics": {
+    "total_datasets": 4438,
+    "total_downloads": 6343592,
+    "total_likes": 23211,
+    "top_authors": {
+      "riman-org": 121,
+      "yuiseki": 74,
+      "HYUKI5": 67,
+      "Aratako": 51,
+      "hpprc": 39,
+      "llm-jp": 38,
+      "ayousanz": 28,
+      "hotchpotch": 25,
+      "agentlans": 25,
+      "deepghs": 22
+    },
+    "top_tasks": {
+      "text-generation": 1137,
+      "text-classification": 593,
+      "question-answering": 487,
+      "translation": 332,
+      "automatic-speech-recognition": 218,
+      "text-to-speech": 189,
+      "text-retrieval": 175,
+      "image-to-text": 162,
+      "token-classification": 139,
+      "feature-extraction": 116
+    },
+    "multilingual_count": 2809
+  }
+}
