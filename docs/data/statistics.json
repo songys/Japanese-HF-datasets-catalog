@@ -1,33 +1,33 @@
 {
-  "last_updated": "2026-12-07T06:18:09.061941",
+  "last_updated": "2026-12-14T12:30:55.759337",
   "statistics": {
-    "total_datasets": 4438,
-    "total_downloads": 6343592,
-    "total_likes": 23211,
+    "total_datasets": 4707,
+    "total_downloads": 9174521,
+    "total_likes": 24209,
     "top_authors": {
-      "riman-org": 121,
+      "riman-org": 182,
+      "japan-opendata": 75,
       "yuiseki": 74,
       "HYUKI5": 67,
       "Aratako": 51,
-      "hpprc": 39,
+      "hpprc": 41,
       "llm-jp": 38,
       "ayousanz": 28,
       "hotchpotch": 25,
-      "agentlans": 25,
-      "deepghs": 22
+      "agentlans": 25
     },
     "top_tasks": {
-      "text-generation": 1137,
-      "text-classification": 593,
-      "question-answering": 487,
-      "translation": 332,
-      "automatic-speech-recognition": 218,
-      "text-to-speech": 189,
-      "text-retrieval": 175,
-      "image-to-text": 162,
-      "token-classification": 139,
-      "feature-extraction": 116
+      "text-generation": 1178,
+      "text-classification": 608,
+      "question-answering": 496,
+      "translation": 334,
+      "automatic-speech-recognition": 227,
+      "text-to-speech": 197,
+      "text-retrieval": 181,
+      "image-to-text": 164,
+      "token-classification": 146,
+      "feature-extraction": 123
     },
-    "multilingual_count": 2809
+    "multilingual_count": 3053
   }
 }
